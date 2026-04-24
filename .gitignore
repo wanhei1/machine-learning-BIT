@@ -1,0 +1,28 @@
+# Local heavy artifacts (do not upload)
+99-local-large-files/
+01-homework/股票预测/1820211041谭昀希+股票预测/data_stocks.csv
+04-datasets/1680841491653/arxiv-metadata-oai-2019.json.zip
+
+# Optional: ignore raw datasets if repository should stay lightweight
+# 04-datasets/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+tempCodeRunnerFile.*
+
+# OS files
+.DS_Store
+Thumbs.db
